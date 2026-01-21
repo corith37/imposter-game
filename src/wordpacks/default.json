@@ -1,0 +1,164 @@
+{
+  "packName": "Default",
+  "categories": [
+    {
+      "id": "animals",
+      "name": "Animals",
+      "words": [
+        "Lion", "Tiger", "Elephant", "Giraffe", "Zebra",
+        "Penguin", "Dolphin", "Eagle", "Bear", "Wolf",
+        "Fox", "Rabbit", "Deer", "Horse", "Cow",
+        "Pig", "Chicken", "Duck", "Owl", "Shark",
+        "Whale", "Octopus", "Butterfly", "Bee", "Spider"
+      ],
+      "pairs": [
+        { "a": "Lion", "b": "Tiger" },
+        { "a": "Dog", "b": "Wolf" },
+        { "a": "Dolphin", "b": "Shark" },
+        { "a": "Butterfly", "b": "Moth" },
+        { "a": "Crocodile", "b": "Alligator" },
+        { "a": "Rabbit", "b": "Hare" },
+        { "a": "Seal", "b": "Sea Lion" },
+        { "a": "Frog", "b": "Toad" },
+        { "a": "Turtle", "b": "Tortoise" },
+        { "a": "Bee", "b": "Wasp" },
+        { "a": "Monkey", "b": "Ape" },
+        { "a": "Rat", "b": "Mouse" },
+        { "a": "Llama", "b": "Alpaca" },
+        { "a": "Crow", "b": "Raven" },
+        { "a": "Leopard", "b": "Cheetah" },
+        { "a": "Buffalo", "b": "Bison" },
+        { "a": "Donkey", "b": "Mule" },
+        { "a": "Goose", "b": "Duck" },
+        { "a": "Parrot", "b": "Parakeet" },
+        { "a": "Squid", "b": "Octopus" }
+      ]
+    },
+    {
+      "id": "food",
+      "name": "Food & Drinks",
+      "words": [
+        "Pizza", "Burger", "Sushi", "Taco", "Pasta",
+        "Salad", "Sandwich", "Steak", "Soup", "Curry",
+        "Pancakes", "Waffles", "Ice Cream", "Chocolate", "Cake",
+        "Coffee", "Tea", "Juice", "Smoothie", "Soda",
+        "Bread", "Cheese", "Eggs", "Bacon", "Rice"
+      ],
+      "pairs": [
+        { "a": "Coffee", "b": "Tea" },
+        { "a": "Pizza", "b": "Calzone" },
+        { "a": "Butter", "b": "Margarine" },
+        { "a": "Ice Cream", "b": "Gelato" },
+        { "a": "Jam", "b": "Jelly" },
+        { "a": "Pancakes", "b": "Waffles" },
+        { "a": "Soda", "b": "Sparkling Water" },
+        { "a": "Ketchup", "b": "Tomato Sauce" },
+        { "a": "Chips", "b": "Fries" },
+        { "a": "Croissant", "b": "Danish" },
+        { "a": "Sushi", "b": "Sashimi" },
+        { "a": "Cupcake", "b": "Muffin" },
+        { "a": "Bagel", "b": "Donut" },
+        { "a": "Burrito", "b": "Wrap" },
+        { "a": "Noodles", "b": "Pasta" },
+        { "a": "Biscuit", "b": "Cookie" },
+        { "a": "Brownie", "b": "Fudge" },
+        { "a": "Lemonade", "b": "Limeade" },
+        { "a": "Hot Dog", "b": "Sausage" },
+        { "a": "Soup", "b": "Stew" }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "Sports",
+      "words": [
+        "Soccer", "Basketball", "Tennis", "Golf", "Baseball",
+        "Hockey", "Football", "Rugby", "Cricket", "Volleyball",
+        "Swimming", "Boxing", "Wrestling", "Skiing", "Snowboarding",
+        "Surfing", "Skateboarding", "Cycling", "Running", "Gymnastics",
+        "Archery", "Fencing", "Rowing", "Badminton", "Table Tennis"
+      ],
+      "pairs": []
+    },
+    {
+      "id": "movies",
+      "name": "Movies & TV",
+      "words": [
+        "Comedy", "Horror", "Action", "Drama", "Thriller",
+        "Documentary", "Animation", "Musical", "Western", "Fantasy",
+        "Sci-Fi", "Romance", "Mystery", "Adventure", "Biography",
+        "Sitcom", "Reality Show", "Game Show", "Talk Show", "News",
+        "Cartoon", "Anime", "Series", "Mini-Series", "Soap Opera"
+      ],
+      "pairs": []
+    },
+    {
+      "id": "professions",
+      "name": "Professions",
+      "words": [
+        "Doctor", "Teacher", "Engineer", "Lawyer", "Chef",
+        "Pilot", "Firefighter", "Police Officer", "Nurse", "Architect",
+        "Dentist", "Accountant", "Journalist", "Photographer", "Musician",
+        "Actor", "Artist", "Writer", "Scientist", "Programmer",
+        "Electrician", "Plumber", "Mechanic", "Farmer", "Veterinarian"
+      ],
+      "pairs": [
+        { "a": "Doctor", "b": "Nurse" },
+        { "a": "Lawyer", "b": "Judge" },
+        { "a": "Chef", "b": "Cook" },
+        { "a": "Actor", "b": "Actress" },
+        { "a": "Pilot", "b": "Co-Pilot" },
+        { "a": "Teacher", "b": "Professor" },
+        { "a": "Waiter", "b": "Bartender" },
+        { "a": "Policeman", "b": "Detective" },
+        { "a": "Dentist", "b": "Orthodontist" },
+        { "a": "Carpenter", "b": "Woodworker" },
+        { "a": "Painter", "b": "Decorator" },
+        { "a": "Singer", "b": "Rapper" },
+        { "a": "Programmer", "b": "Developer" },
+        { "a": "Psychologist", "b": "Psychiatrist" },
+        { "a": "Manager", "b": "Supervisor" },
+        { "a": "Author", "b": "Writer" },
+        { "a": "Photographer", "b": "Videographer" },
+        { "a": "Tailor", "b": "Seamstress" },
+        { "a": "Butcher", "b": "Fishmonger" },
+        { "a": "Baker", "b": "Pastry Chef" }
+      ]
+    },
+    {
+      "id": "places",
+      "name": "Places",
+      "words": [
+        "Beach", "Mountain", "Forest", "Desert", "Island",
+        "City", "Village", "Castle", "Museum", "Library",
+        "Hospital", "School", "Airport", "Train Station", "Mall",
+        "Restaurant", "Hotel", "Park", "Zoo", "Cinema",
+        "Stadium", "Church", "Temple", "Bridge", "Tower"
+      ],
+      "pairs": []
+    },
+    {
+      "id": "hobbies",
+      "name": "Hobbies",
+      "words": [
+        "Reading", "Gaming", "Cooking", "Gardening", "Painting",
+        "Photography", "Dancing", "Singing", "Writing", "Knitting",
+        "Fishing", "Hiking", "Camping", "Bird Watching", "Collecting",
+        "Yoga", "Meditation", "Chess", "Puzzles", "Origami",
+        "Pottery", "Sculpting", "Blogging", "Vlogging", "Podcasting"
+      ],
+      "pairs": []
+    },
+    {
+      "id": "technology",
+      "name": "Technology",
+      "words": [
+        "Smartphone", "Laptop", "Tablet", "Smartwatch", "Headphones",
+        "Television", "Camera", "Drone", "Robot", "Printer",
+        "Wi-Fi", "Bluetooth", "USB", "Cloud", "App",
+        "Website", "Software", "Hardware", "AI", "VR",
+        "Social Media", "Email", "Video Call", "Streaming", "Gaming Console"
+      ],
+      "pairs": []
+    }
+  ]
+}
